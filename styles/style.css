@@ -97,3 +97,26 @@ nav ul li a {
   font-weight: 600;
   margin-bottom: 10px;
 }
+.img{
+  background-color: rgb(229, 65, 65);
+  border-radius: 20px;
+  
+}
+.space{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.card{
+  text-align: center;
+  margin-top: 50px;
+  /* padding-top: 30px; */
+  padding: 20px 10px;
+  border-radius: 10px;
+  background-color: hwb(60 86% 4%);
+  box-shadow: 5px 5px 3px 5px #dedcdc;
+}
+.container{
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
