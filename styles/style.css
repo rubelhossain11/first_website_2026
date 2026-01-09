@@ -67,6 +67,7 @@ nav ul li a {
 }
 .btn-another:hover{
   background-color: cornflowerblue;
+  cursor: pointer;
 }
 .top{
  margin: 5px;
