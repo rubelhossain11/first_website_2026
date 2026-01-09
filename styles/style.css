@@ -33,7 +33,7 @@ nav ul li a {
   border-radius: 5px;
 }
 .btn:hover {
-  background-color: aqua;
+ background-color: cornflowerblue;
   cursor: pointer;
 }
 /* bannar section */
@@ -63,11 +63,22 @@ nav ul li a {
   background-color: rgb(65, 59, 59);
   margin-left: 10px;
   border: 1px solid;
+ 
 }
-.icon {
-  height: 10px;
-  margin-left: 10px;
+.btn-another:hover{
+  background-color: cornflowerblue;
 }
+.top{
+ margin: 5px;
+}
+.icons {
+  display: flex;
+display: inline-block;
+align-items: center;
+
+
+}
+
 .para {
   color: white;
 }
@@ -86,6 +97,17 @@ nav ul li a {
   border-radius: 10px;
   border-style: none;
 }
+.acces:hover{
+  background-color: aquamarine;
+}
+.icon{
+ width: 14px;
+ height: 11px;
+ display: flex;
+ display: inline-block;
+ margin-left: 2px;
+ 
+}
 .main-section {
   margin-top: 30px;
 }
@@ -97,16 +119,16 @@ nav ul li a {
   font-weight: 600;
   margin-bottom: 10px;
 }
-.img{
+.img {
   background-color: rgb(229, 65, 65);
   border-radius: 20px;
-  
 }
-.space{
+.space {
   margin-top: 10px;
   margin-bottom: 10px;
 }
-.card{
+.card {
+  width: 25%;
   text-align: center;
   margin-top: 50px;
   /* padding-top: 30px; */
@@ -115,28 +137,70 @@ nav ul li a {
   background-color: hwb(60 86% 4%);
   box-shadow: 5px 5px 3px 5px #dedcdc;
 }
-.container{
+.container {
   display: flex;
   justify-content: space-evenly;
   gap: 20px;
 }
-.p-color{
+.p-color {
   color: #469165;
 }
 /* knoledge section */
-.knowledge-container{
+.knowledge-container {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-top: 50px;
 }
-.knowledge-img{
+.knowledge-img {
   margin-right: 100px;
 }
-.ready-section{
+.ready-section {
   margin-top: 70px;
-  background-color: #dedcdc;
+  background-color: hwb(60 86% 4%);
   text-align: center;
-  padding: 20px 30px;
+  padding: 40px 0px;
   border-radius: 20px;
+}
+/* footer */
+.footer {
+  background-color: black;
+  height: 400px;
+  width: 100%;
+  margin-top: 70px;
+}
+.foo-color {
+  color: white;
+  margin-bottom: 15px;
+}
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 100px;
+}
+.short-line {
+  width: 65%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 1px;
+  background-color: gray;
+  border: none;
+  margin-top: 150px;
+}
+.p-color {
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
+.acces {
+  margin-right: 5px;
+  margin-bottom: 15px;
+}
+.sp {
+  margin-right: 3px;
 }
